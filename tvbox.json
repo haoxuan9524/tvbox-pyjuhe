@@ -1,82 +1,16 @@
 {
   "sites": [
     {
-      "key": "py_4kyingshi",
-      "name": "🎬影视｜4K影视",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_4kyingshi.py"
-    },
-    {
-      "key": "py_cctv",
-      "name": "📺直播｜CCTV央视",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_cctv.py"
-    },
-    {
-      "key": "py_truvaze",
-      "name": "🎬影视｜Truvaze",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_truvaze.py"
-    },
-    {
-      "key": "py_nunuyingyuan",
-      "name": "🎬影视｜努努影院",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_nunuyingyuan.py"
-    },
-    {
-      "key": "py_wuyeyingshi",
-      "name": "🎬影视｜午夜影视",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_wuyeyingshi.py"
-    },
-    {
-      "key": "py_xinxinyingshi",
-      "name": "🎬影视｜欣欣影视",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_xinxinyingshi.py"
-    },
-    {
-      "key": "py_nishipin",
-      "name": "🎬影视｜泥视频",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_nishipin.py"
-    },
-    {
       "key": "py_duboku",
       "name": "🎬影视｜独播库",
       "type": 3,
       "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_duboku.py"
     },
     {
-      "key": "py_shenshiyingshi",
-      "name": "🎬影视｜绅士影视",
+      "key": "py_sebojuhe",
+      "name": "📺直播｜色播聚合",
       "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_shenshiyingshi.py"
-    },
-    {
-      "key": "py_dadatuyingyuan",
-      "name": "🎬影视｜达达兔影院",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_dadatuyingyuan.py"
-    },
-    {
-      "key": "py_fantunyingshi",
-      "name": "🎬影视｜饭团影视",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_fantunyingshi.py"
-    },
-    {
-      "key": "py_8x8x",
-      "name": "🎬影视｜8X8X",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_8x8x.py"
-    },
-    {
-      "key": "py_91pornkedouwo",
-      "name": "🎬影视｜91Porn蝌蚪窝",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_91pornkedouwo.py"
+      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_sebojuhe.py"
     },
     {
       "key": "py_adultpornaav",
@@ -97,40 +31,10 @@
       "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_duonaoyingyuan.py"
     },
     {
-      "key": "py_weishitv",
-      "name": "🎬影视｜威视TV",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_weishitv.py"
-    },
-    {
-      "key": "py_pengranxindong",
-      "name": "🎬影视｜怦然心动",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_pengranxindong.py"
-    },
-    {
       "key": "py_wushengduanju",
       "name": "📱短剧｜悟圣短剧",
       "type": 3,
       "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_wushengduanju.py"
-    },
-    {
-      "key": "py_xingchenyingyuan",
-      "name": "🎬影视｜星辰影院",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_xingchenyingyuan.py"
-    },
-    {
-      "key": "py_zhizhiyingshi",
-      "name": "🎬影视｜枝枝影视",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_zhizhiyingshi.py"
-    },
-    {
-      "key": "py_dusheyingshi",
-      "name": "🎬影视｜毒舌影视",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_dusheyingshi.py"
     },
     {
       "key": "py_hemajuchang",
@@ -139,16 +43,52 @@
       "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_hemajuchang.py"
     },
     {
-      "key": "py_baopianku",
-      "name": "🎬影视｜爆片库",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_baopianku.py"
-    },
-    {
       "key": "py_meijutiantang",
       "name": "🎬影视｜美剧天堂",
       "type": 3,
       "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_meijutiantang.py"
+    },
+    {
+      "key": "py_sebojuhe2",
+      "name": "📺直播｜色播聚合直播",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_sebojuhe2.py"
+    },
+    {
+      "key": "py_bajieyingshi",
+      "name": "🎬影视｜八戒影视",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_bajieyingshi.py"
+    },
+    {
+      "key": "py_wuyeyingshi",
+      "name": "🎬影视｜午夜影视",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_wuyeyingshi.py"
+    },
+    {
+      "key": "py_xinxinyingshi",
+      "name": "🎬影视｜欣欣影视",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_xinxinyingshi.py"
+    },
+    {
+      "key": "py_dadatuyingyuan",
+      "name": "🎬影视｜达达兔影院",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_dadatuyingyuan.py"
+    },
+    {
+      "key": "py_xingchenyingyuan",
+      "name": "🎬影视｜星辰影院",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_xingchenyingyuan.py"
+    },
+    {
+      "key": "py_dusheyingshi",
+      "name": "🎬影视｜毒舌影视",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_dusheyingshi.py"
     },
     {
       "key": "py_diekayingshi",
@@ -173,126 +113,6 @@
       "name": "🎬影视｜麒麟影视",
       "type": 3,
       "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_qilinyingshi.py"
-    },
-    {
-      "key": "py_actor",
-      "name": "🎬影视｜优酷actor",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_actor.py"
-    },
-    {
-      "key": "py_xiang512",
-      "name": "🎬影视｜香肠派对",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_xiang512.py"
-    },
-    {
-      "key": "py_bajieyingshi",
-      "name": "🎬影视｜八戒影视",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_bajieyingshi.py"
-    },
-    {
-      "key": "py_douyuhuya",
-      "name": "📺直播｜斗鱼虎牙",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_douyuhuya.py"
-    },
-    {
-      "key": "py_hongguoduanju",
-      "name": "📱短剧｜红果短剧",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_hongguoduanju.py"
-    },
-    {
-      "key": "py_shenyedianying",
-      "name": "🎬影视｜深夜电影",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_shenyedianying.py"
-    },
-    {
-      "key": "py_xiongmaozhibo",
-      "name": "📺直播｜熊猫直播",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_xiongmaozhibo.py"
-    },
-    {
-      "key": "py_xiongmaozhibo2",
-      "name": "📺直播｜熊猫直播2",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_xiongmaozhibo2.py"
-    },
-    {
-      "key": "py_sebojuhe",
-      "name": "📺直播｜色播聚合",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_sebojuhe.py"
-    },
-    {
-      "key": "py_maitianyingyuan",
-      "name": "🎬影视｜麦田影院",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_maitianyingyuan.py"
-    },
-    {
-      "key": "py_2048hejidi",
-      "name": "🎬影视｜2048核基地",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_2048hejidi.py"
-    },
-    {
-      "key": "py_91dasai",
-      "name": "🎬影视｜91大赛",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_91dasai.py"
-    },
-    {
-      "key": "py_diduanyingshi",
-      "name": "🎬影视｜低端影视",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_diduanyingshi.py"
-    },
-    {
-      "key": "py_xiongdiyingshi",
-      "name": "🎬影视｜兄弟影视",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_xiongdiyingshi.py"
-    },
-    {
-      "key": "py_nongminyingshi",
-      "name": "🎬影视｜农民影视",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_nongminyingshi.py"
-    },
-    {
-      "key": "py_kekeyingshi",
-      "name": "🎬影视｜可可影视",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_kekeyingshi.py"
-    },
-    {
-      "key": "py_sebojuhe2",
-      "name": "📺直播｜色播聚合直播",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_sebojuhe2.py"
-    },
-    {
-      "key": "py_chabeihu",
-      "name": "🎬影视｜茶杯狐",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_chabeihu.py"
-    },
-    {
-      "key": "py_hanguoxiongmao",
-      "name": "📺直播｜韩国熊猫直播",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_hanguoxiongmao.py"
-    },
-    {
-      "key": "py_xiangchangpaidui",
-      "name": "🎬影视｜香肠派对2",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_xiangchangpaidui.py"
     }
   ],
   "parses": [
