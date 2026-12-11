@@ -25,12 +25,6 @@
       "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_xifuduanju.py"
     },
     {
-      "key": "py_duonaoyingyuan",
-      "name": "🎬影视｜多瑙影院",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_duonaoyingyuan.py"
-    },
-    {
       "key": "py_wushengduanju",
       "name": "📱短剧｜悟圣短剧",
       "type": 3,
@@ -113,6 +107,12 @@
       "name": "🎬影视｜麒麟影视",
       "type": 3,
       "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_qilinyingshi.py"
+    },
+    {
+      "key": "py_zhizhiyingshi",
+      "name": "🎬影视｜枝枝影视",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/py_zhizhiyingshi.py"
     }
   ],
   "parses": [
