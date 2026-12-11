@@ -13,13 +13,13 @@
 | fastly.jsdelivr.net | `https://fastly.jsdelivr.net/gh/haoxuan9524/tvbox-pyjuhe@main/tvbox-fastly.json` |
 | raw.githubusercontent.com | `https://raw.githubusercontent.com/haoxuan9524/tvbox-pyjuhe/main/tvbox-raw.json` |
 
-## 源分类
+## 源分类（49 个）
 
-- 🎬 影视 17 个
-- 📱 短剧 3 个
-- 📺 直播 4 个
-- 🔞 成人 7 个（按需在 TVBox 里隐藏）
-- 其余为综合/追剧类
+- 🎬影视 38 个
+- 📺直播 7 个
+- 📱短剧 4 个
+
+带 🔞 标记的源在名称里，需要的话在 TVBox 里长按隐藏。
 
 ## 验证口径
 
